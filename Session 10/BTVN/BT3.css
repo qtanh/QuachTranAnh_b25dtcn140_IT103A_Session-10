@@ -1,0 +1,48 @@
+*{
+    margin: 0;padding: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 100%;
+    height: 225px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: block;
+}
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+body{
+    background-color: #f4f4f4;
+}
+header{
+    text-align: center;
+    margin: 20px;
+}
+.dish{
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+.dish1 {
+    flex: 0 0 48%; 
+}
+
+.dish2, .dish3 {
+    flex: 0 0 23%; 
+}
+
+.dish4, .dish5 {
+    flex: 0 0 48%; 
+}
+p{
+    color: rgb(139, 128, 3);
+}
+.dish:hover{
+    transform: translateY(-12px);
+    transition: all 0.25s linear;
+}

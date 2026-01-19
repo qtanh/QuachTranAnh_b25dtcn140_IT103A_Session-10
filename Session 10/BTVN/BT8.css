@@ -1,0 +1,83 @@
+*{
+    margin: 0;padding: 0;
+    box-sizing: border-box;
+} 
+header{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    color: yellow;
+    height: 66px;
+}
+nav a{
+    margin: 35px;
+    color: white;
+    text-decoration: none;
+}
+main{
+      display: flex;
+    background-image: url(../Image/posterback.png);
+    width: 100%;
+    height: 570px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+h1{
+    margin: 12px;
+}
+main a{
+    font-size: 20px;
+    margin: 36px;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(255, 242, 62);
+    border: 1px solid rgb(255, 242, 62);
+    border-radius: 10px;
+}
+vice img{
+    height: 225px;
+    width: 225px;
+    border-radius: 12px;
+}
+vice{
+    background-color: white;
+}
+.standout h2{
+    margin: 25px;
+    text-align: center;
+}
+vice img{
+    margin: 16px;
+}
+vice{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 36px;
+}
+.aboutus{
+    background-color: rgb(116, 115, 115);
+    width: 100%;
+    height: 225px;
+}
+.aboutus h2{
+    color: rgb(255, 242, 62);
+    font-size: 45px;
+    text-align: center;
+}
+.aboutus p{
+    color: white;
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+}
